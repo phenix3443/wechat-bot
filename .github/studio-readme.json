@@ -1,0 +1,16 @@
+{
+  "title": "wechat-bot",
+  "description": "简单实现的微信机器人",
+  "navigation": {
+    "项目介绍": "#overview",
+    "许可": "#license",
+    "问题反馈": "https://github.com/phenix3443/wechat-bot/issues"
+  },
+  "badges": [
+    {
+      "label": "License",
+      "url": "https://github.com/phenix3443/wechat-bot/blob/master/LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/wechat-bot"
+    }
+  ]
+}
